@@ -1,0 +1,21 @@
+<link href="{{ url_for('static', filename='css/include/nav.css') }}" rel="stylesheet">
+
+<nav>
+    <div class="nav_wrap">
+        {% if not session.get('signinedMemberId') %}
+            <a href="/">HOME</a>
+            |
+            <a href="/member/signup_form">SIGN-UP</a>
+            |
+            <a href="/member/signin_form">SIGN-IN</a>
+        {% else %}
+            <a href="/">HOME</a>
+            |
+            <a href="/member/signout_confirm">SIGN-OUT</a>
+            |
+            <a href="/member/modify_form">MODIFY</a>
+            |
+            <a href="/member/DELETE_confirm">DELETE</a>
+        {% endif %}
+    </div>
+</nav>

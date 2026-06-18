@@ -1,0 +1,45 @@
+/* HEADER START */
+
+/* HEADER END */
+/* NAV START */
+
+
+/* NAV END */
+/* ARTICLE START */
+/* SIGNUP */
+#signup_wrap div.signup_form {
+    width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+
+}
+
+#signup_wrap .signup_result {
+    width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#signin_wrap div.signin_form {
+    width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+
+}
+
+#signin_wrap .signin_result {
+    width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#signin_wrap p.signin_result {
+    text-align: center;
+}
+
+
+
+/* ARTICLE END */
+/* FOOTER START */
+
+/* FOOTER END */
